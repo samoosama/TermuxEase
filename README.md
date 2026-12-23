@@ -1,0 +1,2 @@
+# TermuxEase
+com.termuxease.app
